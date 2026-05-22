@@ -1,0 +1,72 @@
+# LLM Configuration
+llm:
+  provider: "openai"  # openai / zhipu / custom
+  model: "gpt-4o"
+  api_key: "${OPENAI_API_KEY}"
+  base_url: "https://api.openai.com/v1"
+  temperature: 0.3
+  max_tokens: 8192
+  timeout: 120
+
+# Long Chain Reasoning Configuration
+chain_reasoning:
+  max_context_length: 32000
+  max_reasoning_rounds: 5
+  enable_self_reflection: true
+  enable_cross_validation: true
+
+# Literature Agent Configuration
+literature_agent:
+  max_results: 50
+  languages: ["zh", "en"]
+  sources:
+    - arxiv
+    - pubmed
+    - semantic_scholar
+    - cnki
+  auto_dedup: true
+  quality_threshold: 0.6
+
+# Data Analysis Agent Configuration
+data_agent:
+  supported_formats: ["csv", "xlsx", "json", "pdf"]
+  auto_normalize: true
+  outlier_detection: true
+  visualization: true
+  statistical_methods:
+    - descriptive
+    - correlation
+    - regression
+    - t_test
+    - anova
+
+# Reasoning Agent Configuration
+reasoning_agent:
+  reasoning_depth: "deep"  # shallow / medium / deep
+  enable_causal_inference: true
+  enable_gap_detection: true
+  max_literature_cross_ref: 20
+
+# Writing Agent Configuration
+writing_agent:
+  output_formats: ["markdown", "docx"]
+  citation_style: "apa"  # apa / mla / gb-t7714
+  auto_proofread: true
+  report_templates:
+    - literature_review
+    - experiment_analysis
+    - research_report
+
+# Pipeline Configuration
+pipeline:
+  mode: "sequential"  # sequential / semi_parallel
+  enable_checkpoint: true
+  checkpoint_dir: "output/checkpoints"
+  log_level: "INFO"
+  output_dir: "output"
+
+# Logging
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "output/system.log"

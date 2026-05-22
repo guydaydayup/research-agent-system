@@ -1,0 +1,45 @@
+<svg width="100%" viewBox="0 0 680 720">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+
+<text x="340" y="30" text-anchor="middle" class="th" style="font-size:16px">多Agent协同科研分析系统 — 工作流架构</text>
+
+<rect x="40" y="50" width="600" height="44" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text x="340" y="76" text-anchor="middle" class="th" style="font-size:13px">用户输入：研究方向 / 实验数据 / 文献需求</text>
+
+<line x1="340" y1="94" x2="340" y2="120" stroke="var(--color-border-secondary)" stroke-width="1" marker-end="url(#arrow)"/>
+
+<rect x="40" y="120" width="600" height="90" rx="8" fill="#C7E9FF" stroke="#22A5F7" stroke-width="1"/>
+<text x="340" y="148" text-anchor="middle" class="th" style="font-size:14px;fill:#04578B">Agent 1: 文献检索Agent（数据采集层）</text>
+<text x="340" y="170" text-anchor="middle" class="ts" style="fill:#04578B">批量检索 → 自动去重 → 质量过滤 → LLM智能萃取</text>
+<text x="340" y="190" text-anchor="middle" class="ts" style="fill:#04578B">输出：结构化文献摘要清单、领域研究素材合集</text>
+
+<line x1="340" y1="210" x2="340" y2="236" stroke="var(--color-border-secondary)" stroke-width="1" marker-end="url(#arrow)"/>
+
+<rect x="40" y="236" width="600" height="90" rx="8" fill="#BEFDE3" stroke="#1DC981" stroke-width="1"/>
+<text x="340" y="264" text-anchor="middle" class="th" style="font-size:14px;fill:#057A4A">Agent 2: 数据解析运算Agent（数据处理层）</text>
+<text x="340" y="286" text-anchor="middle" class="ts" style="fill:#057A4A">图表数据提取 → 数据清洗归一化 → 统计建模 → 异常值校验</text>
+<text x="340" y="306" text-anchor="middle" class="ts" style="fill:#057A4A">输出：标准化数据集、指标运算报表、可视化结论</text>
+
+<line x1="340" y1="326" x2="340" y2="352" stroke="var(--color-border-secondary)" stroke-width="1" marker-end="url(#arrow)"/>
+
+<rect x="40" y="352" width="600" height="110" rx="8" fill="#FED2C7" stroke="#EE522F" stroke-width="1.5"/>
+<text x="340" y="380" text-anchor="middle" class="th" style="font-size:14px;fill:#A12C12">Agent 3: 逻辑推演Agent（核心智能层 — 长链推理载体）</text>
+<text x="340" y="402" text-anchor="middle" class="ts" style="fill:#A12C12">跨文献关联溯源 → 实验数据因果推导 → 方案漏洞校验</text>
+<text x="340" y="422" text-anchor="middle" class="ts" style="fill:#A12C12">多轮推理 + 自我反思修正 + 置信度评估</text>
+<text x="340" y="442" text-anchor="middle" class="ts" style="fill:#A12C12">输出：研究脉络分析、因果结论、漏洞整改清单</text>
+
+<line x1="340" y1="462" x2="340" y2="488" stroke="var(--color-border-secondary)" stroke-width="1" marker-end="url(#arrow)"/>
+
+<rect x="40" y="488" width="600" height="90" rx="8" fill="#DAD1FF" stroke="#5B36F2" stroke-width="1"/>
+<text x="340" y="516" text-anchor="middle" class="th" style="font-size:14px;fill:#3819B2">Agent 4: 文稿整编Agent（成果输出层）</text>
+<text x="340" y="538" text-anchor="middle" class="ts" style="fill:#3819B2">汇总整合 → 搭建报告框架 → 逻辑校对 → 标准化排版</text>
+<text x="340" y="558" text-anchor="middle" class="ts" style="fill:#3819B2">输出：文献综述 / 实验研判报告 / 科研分析报告</text>
+
+<line x1="340" y1="578" x2="340" y2="604" stroke="var(--color-border-secondary)" stroke-width="1" marker-end="url(#arrow)"/>
+
+<rect x="40" y="604" width="600" height="44" rx="8" fill="var(--color-background-secondary)" stroke="var(--color-border-secondary)" stroke-width="0.5"/>
+<text x="340" y="630" text-anchor="middle" class="th" style="font-size:13px">最终输出：标准化科研报告（Markdown / DOCX）</text>
+
+<rect x="140" y="670" width="400" height="36" rx="6" fill="var(--color-background-tertiary)" stroke="var(--color-border-tertiary)" stroke-width="0.5"/>
+<text x="340" y="692" text-anchor="middle" class="ts" style="fill:var(--color-text-secondary)">支持二次迭代：用户微调需求 → 系统重复推演优化 → 闭环升级</text>
+</svg>
